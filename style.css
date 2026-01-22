@@ -1,0 +1,39 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.box-qr{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: rgb(48, 77, 77);
+}
+.main-box{
+  background-color: aliceblue;
+  width: 50vh;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+}
+.heading h3{
+  text-decoration: underline;
+  padding: 20px;
+  font-weight: 800;
+}
+.input input{
+  padding:10px 30px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.qr-button button{
+  padding: 5px;
+  border-radius: 50px;
+  background-color:rgb(2, 74, 74);
+  color: aliceblue;
+}
